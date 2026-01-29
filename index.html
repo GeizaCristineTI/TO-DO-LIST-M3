@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title> Lista de Tarefas </title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero" role="banner">
+      <div class="container">
+        <h1>Domine sua rotina antes que ela domine você!</h1>
+        <p class="subtitle">
+          Uma ferramenta pensada para profissionais com muitas demandas:
+          priorize, execute e entregue com previsibilidade.
+        </p>
+      </div>
+    </header>
+
+    <main class="container" role="main">
+      <section class="app" aria-label="Aplicação To Do">
+        <article class="todo-card" aria-labelledby="todo-title">
+          <h2 id="todo-title">Minhas Tarefas</h2>
+
+          <form
+            id="todo-form"
+            class="todo-form"
+            aria-label="Formulário adicionar tarefa"
+          >
+            <input
+              id="title"
+              name="title"
+              type="text"
+              placeholder="Título da tarefa"
+              required
+            />
+            <input
+              id="description"
+              name="description"
+              type="text"
+              placeholder="Descrição (opcional)"
+            />
+            <button id="add-btn" type="submit">Adicionar</button>
+          </form>
+
+          <section id="list-section" aria-live="polite">
+            <ul id="todo-list" class="todo-list"></ul>
+          </section>
+
+          <p class="hint">
+            As tarefas são sincronizadas com a API; se a API não responder, uso
+            localStorage.
+          </p>
+        </article>
+
+        <aside class="tips" aria-label="Dicas para colaboradores">
+          <h3>Dicas rápidas — para colaboradores</h3>
+          <ul>
+            <li>Priorize tarefas que geram impacto em entregas.</li>
+            <li>Quebre grandes demandas em passos acionáveis.</li>
+            <li>Compartilhe prioridades com o time para evitar retrabalho.</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="cards" id="beneficios">
+        <article class="card">
+          <h4>Visibilidade de Entregas</h4>
+          <p>
+            Tenha clareza do que está em andamento, bloqueado ou pronto — reduza
+            surpresas.
+          </p>
+        </article>
+        <article class="card">
+          <h4>Priorização Inteligente</h4>
+          <p>
+            Foque no que gera maior impacto e aumente a taxa de entregas no
+            prazo.
+          </p>
+        </article>
+        <article class="card">
+          <h4>Colaboração Eficiente</h4>
+          <p>Delegue tarefas com contexto e acompanhe progresso sem ruído.</p>
+        </article>
+        <article class="card">
+          <h4>Menos Retrabalho</h4>
+          <p>
+            Planeje antes de executar e evite desperdício de tempo da equipe.
+          </p>
+        </article>
+      </section>
+    </main>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+      </div>
+    </footer>
+    <footer>&copy; 2026 - Lista de Tarefas Desenvolvido para máxima produtividade</footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
